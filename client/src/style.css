@@ -1,0 +1,51 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #111827;
+  color: #f9fafb;
+}
+
+#app {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  height: 100vh;
+}
+
+.sidebar {
+  padding: 12px;
+  overflow: auto;
+  border-right: 1px solid #374151;
+  background: #0f172a;
+}
+
+.viewer {
+  position: relative;
+}
+
+textarea {
+  width: 100%;
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  margin-top: 8px;
+  width: 100%;
+  padding: 8px;
+}
+
+.panel {
+  margin-top: 12px;
+  padding: 8px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 12px;
+}
